@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Created on Sat Nov 30 18:50:09 2024
-
-@author: jamilazaveri
-"""
 
 import mysql.connector
 from mysql.connector import Error
@@ -15,7 +8,7 @@ def create_connection():
         connection = mysql.connector.connect(
             host="localhost",
             user="root",  
-            password="jamilazaveri",  # Replace with your MySQL password
+            password="yourpassword",  # Replace with your MySQL password
             database="FinanceTracker"
         )
         if connection.is_connected():
